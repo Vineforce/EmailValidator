@@ -37,6 +37,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
+      packages: write
 
     steps:
     - name: Download NuGet package
@@ -54,4 +55,10 @@ jobs:
         dotnet nuget push ./nupkg/*.nupkg \
           --api-key "${{ steps.login.outputs.NUGET_API_KEY }}" \
           --source https://api.nuget.org/v3/index.json \
+          --skip-duplicate
+    - name: Publish to GitHub Packages
+      run: |
+        dotnet nuget push ./nupkg/*.nupkg \
+          --api-key "${{ secrets.GITHUB_TOKEN }}" \
+          --source "https://nuget.pkg.github.com/Vineforce/index.json" \
           --skip-duplicate

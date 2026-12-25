@@ -12,6 +12,7 @@
 	  <PackageReadmeFile>README.md</PackageReadmeFile>
 	  <PackageDescription>Package for validating disposable email domains.</PackageDescription>
 	  <PackageProjectUrl>https://www.vineforce.net/</PackageProjectUrl>
+	  <RepositoryUrl>https://github.com/Vineforce/EmailValidator</RepositoryUrl>
   </PropertyGroup>
 	<ItemGroup>
 		<EmbeddedResource Include="disposable_domains.txt" />

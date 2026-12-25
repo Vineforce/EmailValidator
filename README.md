@@ -58,5 +58,3 @@ To add or remove domains, edit `EmailValidator/disposable_domains.txt` (one doma
 dotnet build --configuration Release
 dotnet test --configuration Release
 ```
-
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/vineforce)
