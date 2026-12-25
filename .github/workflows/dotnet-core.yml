@@ -21,10 +21,37 @@ jobs:
     - name: Build
       run: dotnet build --configuration Release --no-restore
     - name: Test
-      run: dotnet test --no-restore --verbosity normal
-    - name: Publish
+      run: dotnet test --configuration Release --no-build --verbosity normal
+    - name: Upload NuGet package
       if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-      uses: brandedoutcast/publish-nuget@v2.5.2
+      uses: actions/upload-artifact@v4
       with:
-        PROJECT_FILE_PATH: EmailValidator/EmailValidator.csproj
-        NUGET_KEY: ${{ secrets.NUGET_API_KEY }}
+        name: nupkg
+        path: EmailValidator/bin/Release/*.nupkg
+
+  publish:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      contents: read
+      id-token: write
+
+    steps:
+    - name: Download NuGet package
+      uses: actions/download-artifact@v4
+      with:
+        name: nupkg
+        path: ./nupkg
+    - name: NuGet Login
+      uses: NuGet/login@v1
+      id: login
+      with:
+        user: ${{ vars.NUGET_USER }}
+    - name: Publish to NuGet
+      run: |
+        dotnet nuget push ./nupkg/*.nupkg \
+          --api-key "${{ steps.login.outputs.NUGET_API_KEY }}" \
+          --source https://api.nuget.org/v3/index.json \
+          --skip-duplicate
