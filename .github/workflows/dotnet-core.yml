@@ -1,30 +1,30 @@
-name: .NET Core  
-  
-on:  
-  push:  
-    branches: [ main ]  
-  pull_request:  
-    branches: [ main ]  
-  
-jobs:  
-  build:  
-    runs-on: ubuntu-latest  
-  
-    steps:  
-    - uses: actions/checkout@v2  
-    - name: Setup .NET Core  
-      uses: actions/setup-dotnet@v1  
-      with:  
-        dotnet-version: '9.x.x'  
-    - name: Install dependencies  
-      run: dotnet restore 
-    - name: Build  
-      run: dotnet build --configuration Release --no-restore 
-    
-    - name: Test  
-      run: dotnet test --no-restore --verbosity normal  
-    - name: Publish  
-      uses: brandedoutcast/publish-nuget@v2.5.2  
-      with:   
-        PROJECT_FILE_PATH: EmailValidator/EmailValidator.csproj  
-        NUGET_KEY: ${{secrets.NUGET_API_KEY}}        
+name: .NET
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '11.0.x'
+    - name: Restore dependencies
+      run: dotnet restore
+    - name: Build
+      run: dotnet build --configuration Release --no-restore
+    - name: Test
+      run: dotnet test --no-restore --verbosity normal
+    - name: Publish
+      if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      uses: brandedoutcast/publish-nuget@v2.5.2
+      with:
+        PROJECT_FILE_PATH: EmailValidator/EmailValidator.csproj
+        NUGET_KEY: ${{ secrets.NUGET_API_KEY }}

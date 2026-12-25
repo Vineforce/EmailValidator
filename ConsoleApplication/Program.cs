@@ -7,21 +7,21 @@ namespace App
         static void Main(string[] args)
         {
             Console.WriteLine("Enter the email address to check if it's disposable:");
-            string userEmail = Console.ReadLine();
+            string? userEmail = Console.ReadLine();
 
             if (!string.IsNullOrWhiteSpace(userEmail))
             {
-                // Call the method to check if the email is disposable
                 EmailValidator emailValidator = new EmailValidator();
-                bool isDisposable = emailValidator.IsDisposableEmail(userEmail);
-                // Output the result
-                if (isDisposable)
+                try
                 {
-                    Console.WriteLine($"The email '{userEmail}' is disposable.");
+                    bool isDisposable = emailValidator.IsDisposableEmail(userEmail);
+                    Console.WriteLine(isDisposable
+                        ? $"The email '{userEmail}' is disposable."
+                        : $"The email '{userEmail}' is not disposable.");
                 }
-                else
+                catch (ArgumentException ex)
                 {
-                    Console.WriteLine($"The email '{userEmail}' is not disposable.");
+                    Console.WriteLine(ex.Message);
                 }
             }
             else

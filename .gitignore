@@ -7,3 +7,8 @@
 /.vs/EmailValidator
 /ConsoleApplication/bin/Debug/net9.0
 /EmailValidator/bin/Debug
+*.dll
+/ConsoleApplication/bin/Release/net11.0
+/EmailValidator/bin/Release
+/EmailValidator.Tests/bin
+/EmailValidator.Tests/obj
