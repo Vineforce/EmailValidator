@@ -21,6 +21,7 @@ public class EmailValidatorTests
     [InlineData("user@gmail.com")]
     [InlineData("user@outlook.com")]
     [InlineData("user@example.com")]
+    [InlineData("user@xmail.com")]
     [InlineData("user@not10minutemail.com")]
     public void IsDisposableEmail_NonDisposableDomain_ReturnsFalse(string email)
     {

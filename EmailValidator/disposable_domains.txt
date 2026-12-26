@@ -1,3 +1,4 @@
+# Source: https://github.com/disposable-email-domains/disposable-email-domains/blob/main/disposable_email_blocklist.conf
 0-mail.com
 0-mailer.dynv6.net
 000-webmail.myhome-server.de
@@ -20,7 +21,6 @@
 045692.xyz
 062e.com
 0815.ru
-0815.ry
 0815.su
 0845.ru
 092088.xyz
@@ -178,7 +178,6 @@
 20mm.eu
 2120001.net
 216222.xyz
-21cn.com
 21mail.top
 2200freefonts.com
 22345377.xyz
@@ -381,7 +380,6 @@
 971007.xyz
 981027.xyz
 98104.cn
-99.com
 9911000.xyz
 992551.xyz
 99cows.com
@@ -700,7 +698,6 @@ aircoolmedic.xyz
 aircourriel.com
 airhemp.com
 airmailbox.website
-airsi.de
 airsworld.net
 airychen.com
 aisub.store
@@ -1097,7 +1094,6 @@ assethvacrepair.xyz
 assetmaintenance.xyz
 assetscaredubai.xyz
 assetsdesk.xyz
-asso.st
 assurmail.net
 astonut.tk
 astroempires.info
@@ -1852,7 +1848,6 @@ c-eric.fr.nf
 c-newstv.ru
 c-pkk.icu
 c-tta.top
-c01.kr
 c14.mobi
 c1ph3r.xyz
 c28.mobi
@@ -1988,7 +1983,6 @@ cbsbada.com
 cbty.ru
 cbty.store
 cbvl.co.uk
-cc.liamria
 cc17.name.ng
 cc18.name.ng
 cc3.name.ng
@@ -4071,7 +4065,6 @@ fpgrabber.com
 fpt-student-support.store
 fqys.hair
 fr.cr
-fr.nf
 fr33mail.info
 fragolina2.tk
 france.edu.pl
@@ -4504,7 +4497,6 @@ gmailxsn.com
 gmailxsn.site
 gmailxsn.space
 gmailxyz.bond
-gmal.com
 gmali.info
 gmali.online
 gmatch.org
@@ -4849,16 +4841,6 @@ gykf.hair
 gyknife.com
 gynzi.co.uk
 gynzi.es
-gynzy.at
-gynzy.es
-gynzy.eu
-gynzy.gr
-gynzy.info
-gynzy.lt
-gynzy.mobi
-gynzy.pl
-gynzy.ro
-gynzy.sk
 gzb.ro
 gzeos.com
 h0tmaii.com
@@ -5106,7 +5088,6 @@ hochsitze.com
 hohohim.com
 hoichvu.ddnsfree.com
 hokyflix.site
-hola.org
 holio.day
 holl.ga
 holmes.de5.net
@@ -5479,7 +5460,6 @@ infobuzzsite.com
 infocom.zp.ua
 infoisp.me
 infolinewest.com
-infos.st
 ingam.online
 inggo.org
 ingrich.com
@@ -5572,7 +5552,6 @@ iopoloias.bond
 iotf.net
 iozak.com
 ip4.pp.ua
-ip6.li
 ip6.pp.ua
 ipaddressforme.com
 ipinf.eu.org
@@ -5675,7 +5654,6 @@ ivoryzenith.bond
 ivpnxoo.cfd
 ivythorn.net
 iwatermail.com
-iwi.net
 iwx4k98.theworkpc.com
 ixaks.com
 ixhale.com
@@ -6187,7 +6165,6 @@ kranove.com
 kravintis.cfd
 krd.ag
 kreabaka.site
-kro.kr
 krouter.net
 krsw.tk
 kruat.com
@@ -6815,7 +6792,6 @@ mailhazard.com
 mailhazard.us
 mailhex.com
 mailhotvippro.com
-mailhub.pro
 mailhz.me
 mailimate.com
 mailin8r.com
@@ -6986,7 +6962,6 @@ manhmmonew.online
 manifestgenerator.com
 mannawo.com
 mansiondev.com
-manybrain.com
 maohe.cloud
 maplecomet.bond
 maplecypress.bond
@@ -9817,7 +9792,6 @@ siempre.gratis
 sifan077.cc.cd
 siftportal.ru
 sifu.lol
-sify.com
 sig.de5.net
 signalxp.com
 signsoflife.org.uk
@@ -12303,7 +12277,6 @@ xkx.me
 xkxkud.com
 xl.cx
 xlcsh.icu
-xmail.com
 xmailer.be
 xmailtm.com
 xmaily.com
@@ -12335,7 +12308,6 @@ xpromail.xyz
 xqmm.hair
 xqqgegsd.eu.cc
 xrap.de
-xrho.com
 xshop.bond
 xsioap.eu.cc
 xsnipersquad.com

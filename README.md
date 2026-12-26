@@ -4,7 +4,7 @@ A lightweight .NET 11 library (`Vineforce.DisposableEmailValidator`) to validate
 
 ## Features
 
-- **12,760+ disposable email domains** bundled as an embedded text resource (`disposable_domains.txt`).
+- **12,731 disposable email domains** bundled as an embedded text resource (`disposable_domains.txt`), sourced from [`disposable-email-domains/disposable_email_blocklist.conf`](https://github.com/disposable-email-domains/disposable-email-domains/blob/main/disposable_email_blocklist.conf).
 - **Fast $O(1)$ lookups** backed by a case-insensitive `FrozenSet<string>`.
 - **Subdomain detection** (e.g., `user@sub.10minutemail.com` matches `10minutemail.com`).
 - **Zero-allocation** domain/subdomain checks using `ReadOnlySpan<char>` and `[GeneratedRegex]`.
@@ -50,7 +50,7 @@ bool known = DisposableEmailDomains.DisposableDomains.Contains("10minutemail.com
 
 ## Updating the Domain List
 
-To add or remove domains, edit `EmailValidator/disposable_domains.txt` (one domain per line; blank lines and `#` comments are ignored) and rebuild.
+The domain list in `EmailValidator/disposable_domains.txt` is synced from [`disposable-email-domains/disposable_email_blocklist.conf`](https://github.com/disposable-email-domains/disposable-email-domains/blob/main/disposable_email_blocklist.conf). To add, remove, or sync domains, update `EmailValidator/disposable_domains.txt` (one domain per line; blank lines and `#` comments are ignored) and rebuild.
 
 ## Build & Test
 

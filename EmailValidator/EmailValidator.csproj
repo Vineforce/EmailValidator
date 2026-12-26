@@ -7,7 +7,7 @@
 	  <RootNamespace>Vineforce</RootNamespace>
 	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	  <PackageId>Vineforce.DisposableEmailValidator</PackageId>
-	  <Version>2.0.0</Version>
+	  <Version>2.0.1</Version>
 	  <PackageIcon>images/vineforce_icon.png</PackageIcon>
 	  <PackageReadmeFile>README.md</PackageReadmeFile>
 	  <PackageDescription>Package for validating disposable email domains.</PackageDescription>
